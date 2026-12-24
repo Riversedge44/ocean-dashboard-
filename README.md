@@ -2,6 +2,8 @@
 
 An animated underwater map of a cybersecurity home lab. Each machine in the lab is a sea creature, and it swims in the zone for its network segment. Turn a machine on in the side list and its creature joins the water. Tap any creature to see its role, hostname and address.
 
+**[Open the live dashboard](https://riversedge44.github.io/ocean-dashboard-/)**
+
 ![Ocean Dashboard screenshot](docs/screenshot.png)
 
 ## The zones
@@ -21,7 +23,7 @@ Turning a host off (Atlantis, Lighthouse or Kraken) hides every VM that runs on 
 
 ## Running it
 
-It's one self-contained HTML file with no build step and no dependencies. Open `index.html` in a browser, or serve the folder with any static file server.
+It's one self-contained HTML file with no build step and no dependencies. Try it on the [live site](https://riversedge44.github.io/ocean-dashboard-/), open `index.html` in a browser, or serve the folder with any static file server.
 
 Your toggles are saved in your own browser's local storage and go nowhere else.
 
